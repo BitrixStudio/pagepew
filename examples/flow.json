@@ -1,0 +1,31 @@
+{
+  "baseUrl": "https://example.com",
+  "viewport": { "width": 1280, "height": 800, "deviceScaleFactor": 1 },
+  "output": { "file": "demo.mp4", "fps": 30 },
+  "options": {
+    "waitUntil": "networkidle",
+    "timeoutMs": 30000,
+    "disableAnimations": true
+  },
+  "steps": [
+    { "goto": "/" },
+    { "recordStart": {} },
+    {
+      "scroll": {
+        "mode": "continuous",
+        "speedPxPerSec": 900,
+        "durationMs": 2500
+      }
+    },
+    { "click": { "selector": "text=More information" } },
+    { "sleep": { "ms": 800 } },
+    {
+      "scroll": {
+        "mode": "continuous",
+        "speedPxPerSec": 700,
+        "durationMs": 1500
+      }
+    },
+    { "recordStop": {} }
+  ]
+}

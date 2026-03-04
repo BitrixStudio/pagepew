@@ -1,0 +1,40 @@
+{
+  "name": "pagepew",
+  "version": "0.0.1",
+  "description": "CLI to screenshot and record scrolling web pages",
+  "type": "module",
+  "bin": {
+    "pagepew": "dist/cli.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BitrixStudio/pagepew.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BitrixStudio/pagepew/issues"
+  },
+  "homepage": "https://github.com/BitrixStudio/pagepew#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/cli.js",
+    "postinstall": "node ./scripts/install-browsers.mjs"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "fast-glob": "^3.3.2",
+    "playwright": "^1.47.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
